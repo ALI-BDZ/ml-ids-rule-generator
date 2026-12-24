@@ -108,7 +108,3 @@ The tests build small synthetic CSVs and an ARFF file in temporary folders. They
 - No model files are saved, and there is no cross-validation, threshold tuning or probability calibration.
 - The merge loads each file into memory after chunked reading, so very large datasets need more RAM than the chunk size suggests.
 - Log files and raw packet captures are not supported.
-
-## License
-
-MIT. See `LICENSE`.
